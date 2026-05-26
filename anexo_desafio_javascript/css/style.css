@@ -1,0 +1,179 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300&display=swap');
+
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background: #FFFFFF;
+    height: 100%;
+    font-family: 'Roboto', sans-serif;
+}
+
+html {
+    height: 100%;
+}
+
+.carousel-container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+
+.carousel-container button{
+    opacity: 0;
+    transition: opacity 0.3s;
+}
+
+.carousel-container:hover button{
+    opacity: 1;
+}
+
+#btn-anterior, #btn-proximo {
+    display: flex;
+    align-items: center;
+    background-color: #1351d8;
+    color: white;
+    border-radius: 20px;
+    width: 30px;
+    height: 100px;
+    transition: 0.3s;
+    font-size: 20px;
+}
+
+#btn-anterior:hover, #btn-proximo:hover {
+    background-color: #1b357e;
+    transform: scale(1.05);
+    cursor: pointer;
+    box-shadow: 0px 0px 15px rgba(37, 54, 110, 0.404);
+}
+
+div#carousel {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 80%;
+    transition: all 0.5s ease-in-out;
+}
+
+div#carousel img {
+    display: flex;
+    margin-top: 50px;
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+div#carousel-title a {
+    text-decoration: none;
+    color: black;
+}
+
+strong {
+    color: #1B357E;
+    font-weight: bold;
+}
+
+div#carousel-title  {
+    display: block;
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+div#carousel-title a:hover {
+    color: #1b357e;
+}
+
+header ul {
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+}
+
+ul {
+	display: inline-block;
+}
+
+header {
+    background: #FFFFFF;
+    border-bottom: 1px solid #ccc;
+    margin-bottom: 10px;
+    padding: 10px;
+}
+
+header div {
+    display: inline;
+    vertical-align: middle;
+}
+
+header nav {
+    display: inline-block;
+    vertical-align: middle;
+    width: 80vw;
+}
+
+header nav a {
+    color: #1351d8;
+    font-size: 20px;
+    text-decoration: none;
+    font-weight: 900;
+    margin-left: 14px;
+    margin-right: 14px;
+}
+
+header nav a:hover {
+    color: #1b357e;
+    text-decoration: none;
+    font-weight: 900;
+}
+
+nav li {
+    display: inline;
+    list-style: none;
+}
+
+main {
+    min-height: calc(100% - 167px);
+    margin-bottom: 0%;
+}
+
+/*Rodapé*/
+
+nav#social {
+    display: inline;
+    width: 80%;
+}
+
+nav#social ul img {
+    width: 28px;
+}
+
+span.redesociais {
+    color: #ffffff;
+    vertical-align: super;
+}
+
+footer {
+    background: #1B357E;
+    padding: 20px;
+}
+
+footer div {
+    display: inline;
+    float: right;
+    margin-right: 40px;
+}
+
+button:hover {
+    background: #1b357e;
+}
+
+button {
+    background: #1351d8;
+    color: #fff;
+    border: 0px;
+    border-radius: 10px;
+}
